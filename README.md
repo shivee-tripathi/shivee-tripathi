@@ -5,7 +5,7 @@
 
 ### AI & Full Stack Development Enthusiast
 
-**ECE Student | Aspiring Software Developer | Lifelong Learner**
+**EACE Student | Aspiring Software Developer | Lifelong Learner**
 
 <p>
   <img src="https://img.shields.io/badge/Focus-Software%20Development-2563EB?style=flat-square"/>
@@ -19,14 +19,14 @@
 
 ## 👋 About Me
 
-Hello! I'm **Shivee Tripathi**, an Electronics and Computer Engineering student at MITS Gwalior with a growing interest in Artificial Intelligence and Full Stack Development.
+Hello! I'm **Shivee Tripathi**, an Electrical and Computer Engineering student at MITS Gwalior with a growing interest in Artificial Intelligence and Full Stack Development.
 
 I'm a beginner developer who enjoys learning new technologies, exploring programming concepts, and turning ideas into practical projects.
 
 - 🎓 Pursuing B.Tech in Electronics and Computer Engineering.
 - 💻 Exploring software development and web technologies.
-- 🌱 Currently strengthening my programming and problem-solving skills.
-- 🧠 Learning Data Structures & Algorithms using C++.
+- 🌱 strengthening my programming and problem-solving skills.
+- 🧠 Data Structures & Algorithms using C++.
 - 🚀 Interested in Artificial Intelligence and Full Stack Development.
 - 🎯 Focused on continuous learning and building practical projects.
 
@@ -113,7 +113,7 @@ An educational web project focused on creating a structured and user-friendly in
 
 Bachelor of Technology (B.Tech)
 
-Electronics and Computer Engineering (ECE)
+Electrical and Computer Engineering (EACE)
 
 2025 – 2029
 
