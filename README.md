@@ -1,5 +1,8 @@
 
 <div align="center">
+<div align="center">
+  <img src="portfolio_banner.png" width="100%" alt="Shivee Tripathi">
+</div>
 
 # SHIVEE TRIPATHI
 
